@@ -3,10 +3,19 @@
   "name": "Simmer",
   "tagline": "One-line hook shown under the name.",
   "description": "Two or three sentences that sell the app: what it does, who it's for, and why it's worth a click.",
+  "features": [
+    "Import recipes from any link",
+    "Cook step by step",
+    "Shopping lists that skip your pantry"
+  ],
+  "audience": "Home cooks who plan the week ahead",
   "url": "https://simmer.octocat.guru",
   "image": "docs/screenshot.png",
   "icon": "🍲",
-  "tags": ["cooking", "planner"],
+  "tags": [
+    "cooking",
+    "planner"
+  ],
   "cta": "Start cooking",
   "order": 2,
   "hidden": false

@@ -6,16 +6,64 @@
   "type": "object",
   "additionalProperties": false,
   "properties": {
-    "$schema": { "type": "string" },
-    "name": { "type": "string", "description": "Display name." },
-    "tagline": { "type": "string", "description": "Short hook, about 10 words." },
-    "description": { "type": "string", "description": "Marketing pitch, 2 to 3 sentences." },
-    "url": { "type": "string", "format": "uri", "description": "Where the app lives. Overrides apps.config.json." },
-    "image": { "type": "string", "description": "Screenshot. A path inside the repo (copied at build time, so private repos work) or an https URL." },
-    "icon": { "type": "string", "description": "An emoji, shown when there is no image." },
-    "tags": { "type": "array", "items": { "type": "string" }, "description": "Chips on the card. Defaults to repo topics." },
-    "cta": { "type": "string", "description": "Button text. Defaults to 'Open app'." },
-    "order": { "type": "number", "description": "Lower numbers show first." },
-    "hidden": { "type": "boolean", "description": "Leave the app off the page." }
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name."
+    },
+    "tagline": {
+      "type": "string",
+      "description": "Short hook, about 10 words."
+    },
+    "description": {
+      "type": "string",
+      "description": "Marketing pitch, 2 to 3 sentences."
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 6,
+      "description": "What you can do with the app: 3 to 5 short points, shown as a checklist on the card."
+    },
+    "audience": {
+      "type": "string",
+      "description": "Who it's for, shown as 'Built for \u2026' on the card."
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Where the app lives. Overrides apps.config.json."
+    },
+    "image": {
+      "type": "string",
+      "description": "Screenshot. A path inside the repo (copied at build time, so private repos work) or an https URL."
+    },
+    "icon": {
+      "type": "string",
+      "description": "An emoji, shown when there is no image."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Chips on the card. Defaults to repo topics."
+    },
+    "cta": {
+      "type": "string",
+      "description": "Button text. Defaults to 'Open app'."
+    },
+    "order": {
+      "type": "number",
+      "description": "Lower numbers show first."
+    },
+    "hidden": {
+      "type": "boolean",
+      "description": "Leave the app off the page."
+    }
   }
 }

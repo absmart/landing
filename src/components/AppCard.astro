@@ -5,6 +5,8 @@ interface Props {
     name: string;
     tagline: string;
     description: string;
+    features: string[];
+    audience: string;
     url: string;
     icon: string;
     tags: string[];
@@ -40,6 +42,16 @@ const hue = (index * 67 + 255) % 360;
     <h3><a href={app.url}>{app.name}</a></h3>
     {app.tagline && <p class="tagline">{app.tagline}</p>}
     {app.description && <p class="description">{app.description}</p>}
+    {
+      app.features.length > 0 && (
+        <ul class="features">
+          {app.features.slice(0, 6).map((f) => (
+            <li>{f}</li>
+          ))}
+        </ul>
+      )
+    }
+    {app.audience && <p class="audience"><span>Built for</span> {app.audience}</p>}
     {
       app.tags.length > 0 && (
         <ul class="tags">
@@ -115,6 +127,41 @@ const hue = (index * 67 + 255) % 360;
     margin: 0;
     color: var(--muted);
     line-height: 1.6;
+  }
+  .features {
+    list-style: none;
+    margin: 0.2rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+  .features li {
+    position: relative;
+    padding-left: 1.6rem;
+    line-height: 1.5;
+    font-size: 0.95rem;
+  }
+  .features li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.3rem;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background: hsl(var(--hue) 70% 50% / 0.18)
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+      center / 0.75rem no-repeat;
+  }
+  .audience {
+    margin: 0.2rem 0 0;
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+  .audience span {
+    font-weight: 600;
+    color: hsl(var(--hue) 70% var(--accent-lightness));
   }
   .tags {
     display: flex;

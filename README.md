@@ -22,6 +22,8 @@ Add an `octocat.json` file to the root of the app's repo. Every field is optiona
   "name": "Simmer",
   "tagline": "One-line hook shown under the name.",
   "description": "Two or three sentences that sell the app.",
+  "features": ["Import recipes from any link", "Cook step by step", "Shopping lists that skip your pantry"],
+  "audience": "Home cooks who plan the week ahead",
   "image": "docs/screenshot.png",
   "icon": "🍲",
   "tags": ["cooking", "planner"],
@@ -32,6 +34,7 @@ Add an `octocat.json` file to the root of the app's repo. Every field is optiona
 ```
 
 - `image` can be a path inside the repo (png, jpg, webp, gif, svg or avif) or an `https://` URL. A 16:9 screenshot looks best.
+- `features` is a short checklist of what you can do (3 to 5 points works best). `audience` shows as "Built for …".
 - `icon` is an emoji, shown when there's no image.
 - `tags` default to the repo's topics.
 - `order` sets the position (lower comes first). `hidden: true` leaves the app off the page.
