@@ -12,7 +12,7 @@
       "fallback": { "name": "Simmer" }
     },
     {
-      "repo": "absmart/aznet",
+      "repo": "absmart/cloud-network-calc",
       "url": "https://aznet.octocat.guru",
       "fallback": { "name": "AzNet" }
     },
