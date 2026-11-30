@@ -17,7 +17,7 @@
       "fallback": { "name": "AzNet" }
     },
     {
-      "repo": "absmart/azpol",
+      "repo": "absmart/azure-governance-planner",
       "url": "https://azpol.octocat.guru",
       "fallback": { "name": "AzPol" }
     }
