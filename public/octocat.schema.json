@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://octocat.guru/octocat.schema.json",
+  "title": "octocat.guru app manifest",
+  "description": "Put this file at the root of an app's repo as octocat.json. Every field is optional; missing fields fall back to the repo's name, description, topics and homepage.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "description": "Display name." },
+    "tagline": { "type": "string", "description": "Short hook, about 10 words." },
+    "description": { "type": "string", "description": "Marketing pitch, 2 to 3 sentences." },
+    "url": { "type": "string", "format": "uri", "description": "Where the app lives. Overrides apps.config.json." },
+    "image": { "type": "string", "description": "Screenshot. A path inside the repo (copied at build time, so private repos work) or an https URL." },
+    "icon": { "type": "string", "description": "An emoji, shown when there is no image." },
+    "tags": { "type": "array", "items": { "type": "string" }, "description": "Chips on the card. Defaults to repo topics." },
+    "cta": { "type": "string", "description": "Button text. Defaults to 'Open app'." },
+    "order": { "type": "number", "description": "Lower numbers show first." },
+    "hidden": { "type": "boolean", "description": "Leave the app off the page." }
+  }
+}

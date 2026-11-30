@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.astro/
+.env
+# Generated at build time by scripts/fetch-apps.mjs
+src/data/apps.json
+public/apps/
