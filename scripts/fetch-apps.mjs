@@ -81,6 +81,8 @@ async function loadApp(entry, index) {
     tagline: manifest.tagline ?? fb.tagline ?? '',
     description: manifest.description ?? repoInfo.description ?? fb.description ?? `Explore ${fb.name ?? slug} at ${(entry.url ?? '').replace(/^https?:\/\//, '')}.`,
     url: manifest.url ?? entry.url ?? repoInfo.homepage ?? fb.url ?? '#',
+    features: manifest.features ?? fb.features ?? [],
+    audience: manifest.audience ?? fb.audience ?? '',
     icon: manifest.icon ?? fb.icon ?? '',
     tags: manifest.tags ?? (repoInfo.topics?.length ? repoInfo.topics : fb.tags ?? []),
     cta: manifest.cta ?? fb.cta ?? 'Open app',
