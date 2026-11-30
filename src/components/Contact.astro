@@ -1,0 +1,7 @@
+---
+// Where people can reach whoever runs octocat.guru. Set the CONTACT_EMAIL repository
+// variable (Settings → Secrets and variables → Actions → Variables) to fill it in.
+const email = import.meta.env.PUBLIC_CONTACT_EMAIL;
+---
+
+{email ? <a href={`mailto:${email}`}>{email}</a> : <span>the contact address on the app you use</span>}
