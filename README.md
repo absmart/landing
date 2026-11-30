@@ -54,6 +54,8 @@ Edit `apps.config.json`.
 3. **GitHub Pages.** Settings → Pages → Source: *GitHub Actions*.
 4. **Custom domain.** Settings → Pages → Custom domain: `octocat.guru`. At your DNS provider, add `A` records for `octocat.guru` pointing to `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`. Optionally add a `www` `CNAME` record pointing to `absmart.github.io`. Once the DNS check passes, tick *Enforce HTTPS*. To stop anyone else claiming the domain, also [verify it](https://github.com/settings/pages) on your account.
 
+5. **Contact address.** The privacy and terms pages at `/privacy` and `/terms` show a contact email. Add it under Settings → Secrets and variables → Actions → **Variables** as `CONTACT_EMAIL`. Until it's set, the pages point people to the app they use.
+
 ## Local development
 
 ```sh

@@ -48,6 +48,7 @@ const description = 'A collection of apps and services built and hosted by Alex 
           new Date(data.generatedAt).toLocaleDateString('en-US', { dateStyle: 'medium' })
         }
       </p>
+      <p class="legal"><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
     </footer>
   </body>
 </html>
@@ -176,5 +177,11 @@ const description = 'A collection of apps and services built and hosted by Alex 
     text-align: center;
     font-size: 0.9rem;
     color: var(--muted);
+  }
+  footer p {
+    margin: 0.3rem 0;
+  }
+  footer a {
+    color: inherit;
   }
 </style>

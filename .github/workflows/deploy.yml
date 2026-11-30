@@ -34,6 +34,8 @@ jobs:
         env:
           # Fine-grained token with read-only Contents + Metadata on the app repos.
           APPS_TOKEN: ${{ secrets.APPS_TOKEN }}
+          # Shown on the privacy and terms pages. Set as a repository variable.
+          PUBLIC_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist

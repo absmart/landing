@@ -1,0 +1,69 @@
+---
+import Legal from '../layouts/Legal.astro';
+import Contact from '../components/Contact.astro';
+---
+
+<Legal title="Privacy Policy">
+  <p> <strong>octocat.guru</strong> is a personal site that hosts a few small apps and services. This policy covers the
+    octocat.guru home page and the parts the apps share, such as sign-in. Each app runs on its own address (for example
+    simmer.octocat.guru), and where an app has its own privacy policy, that policy describes the data the app keeps and
+    takes priority over this one.
+  </p>
+
+  <h2>This home page</h2>
+  <p>
+    The home page at octocat.guru is a static page. It has no sign-in, no cookies, no analytics, no ads and no
+    trackers, and it doesn't collect anything you type, because there's nothing to type in. It's hosted on <strong>GitHub Pages</strong>. Like any web host, GitHub may log technical details of each visit, such as your IP
+    address, for security and to keep the service running, under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.
+  </p>
+
+  <h2>Shared sign-in</h2>
+  <p>
+    Apps that need an account can share one sign-in setup under the octocat.guru name. When you sign in with Google or
+    Microsoft, the consent screen may say <strong>octocat.guru</strong> rather than the app's name. The apps only ask
+    for your basic profile: your name, email address and profile picture link. They never see your password and
+    can't read your email, files, contacts or anything else in your Google or Microsoft account.
+  </p>
+  <p>
+    The same account may be used to sign you in to other octocat.guru apps you use, but signing in to one app doesn't
+    give you access to another. Each app decides for itself who can use it.
+  </p>
+
+  <h2>Your data in each app</h2>
+  <ul>
+    <li>What you create in an app stays in that app. It isn't shared with or used by the other octocat.guru apps.</li>
+    <li>Your data is used only to run the app for you. It's never sold, and never used for advertising.</li>
+    <li>
+      Some apps, such as the Azure planning tools, work without an account and save your work in your own browser's
+      storage. Clearing your browser's site data removes it.
+    </li>
+  </ul>
+
+  <h2>Services the apps rely on</h2>
+  <p>
+    Depending on the app, these may include <strong>GitHub</strong>, <strong>Vercel</strong> and <strong>Microsoft Azure</strong> for hosting, <strong>Supabase</strong> for databases, file storage and sign-in, <strong>Google</strong> and <strong>Microsoft</strong> for sign-in, and <strong>Google Maps Platform</strong> for
+    maps and place search. Each handles data under its own privacy policy. An app's own policy lists the services it
+    uses.
+  </p>
+
+  <h2>Keeping and deleting your data</h2>
+  <p>
+    You can delete what you've added in an app from inside that app, where it offers that. To have your account and
+    everything linked to it deleted, contact <Contact />. It will be done within 30 days.
+  </p>
+
+  <h2>Security</h2>
+  <p>
+    Everything on octocat.guru is served over HTTPS, and apps with accounts only let each account read its own data.
+    No system is perfectly secure, so please don't store anything you couldn't afford to have exposed.
+  </p>
+
+  <h2>Children</h2>
+  <p>octocat.guru isn't meant for children under 13 and doesn't knowingly collect their data.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the date at the top changes too.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or requests: <Contact />.</p>
+</Legal>
