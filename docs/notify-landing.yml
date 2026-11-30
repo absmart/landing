@@ -1,0 +1,21 @@
+# Optional: copy to .github/workflows/notify-landing.yml in an app repo.
+# Rebuilds octocat.guru as soon as that app's octocat.json changes, instead of
+# waiting for the daily rebuild. Needs a LANDING_DISPATCH_TOKEN secret in the app
+# repo: a fine-grained token on absmart/landing with "Contents: read and write".
+name: Notify landing page
+
+on:
+  push:
+    branches: [main]
+    paths: [octocat.json, docs/screenshot.*]
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -fsS -X POST \
+            -H "Authorization: Bearer ${{ secrets.LANDING_DISPATCH_TOKEN }}" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/absmart/landing/dispatches \
+            -d '{"event_type":"app-updated"}'

@@ -1,0 +1,25 @@
+{
+  "$comment": "The apps shown on octocat.guru. `repo` is where octocat.json is read from. `fallback` is used when the repo can't be read (no token, local dev, or the file is missing).",
+  "apps": [
+    {
+      "repo": "absmart/adventurer",
+      "url": "https://adventurer.octocat.guru",
+      "fallback": { "name": "Adventurer" }
+    },
+    {
+      "repo": "absmart/simmer",
+      "url": "https://simmer.octocat.guru",
+      "fallback": { "name": "Simmer" }
+    },
+    {
+      "repo": "absmart/aznet",
+      "url": "https://aznet.octocat.guru",
+      "fallback": { "name": "AzNet" }
+    },
+    {
+      "repo": "absmart/azpol",
+      "url": "https://azpol.octocat.guru",
+      "fallback": { "name": "AzPol" }
+    }
+  ]
+}

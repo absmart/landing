@@ -1,0 +1,13 @@
+{
+  "$schema": "https://octocat.guru/octocat.schema.json",
+  "name": "Simmer",
+  "tagline": "One-line hook shown under the name.",
+  "description": "Two or three sentences that sell the app: what it does, who it's for, and why it's worth a click.",
+  "url": "https://simmer.octocat.guru",
+  "image": "docs/screenshot.png",
+  "icon": "🍲",
+  "tags": ["cooking", "planner"],
+  "cta": "Start cooking",
+  "order": 2,
+  "hidden": false
+}
